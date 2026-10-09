@@ -12,11 +12,11 @@ permalink: /hours/
 | Monday |  | closed | closed |
 | Tuesday | | closed | closed |
 | Wednesday | | closed | closed |
-| Thursday | | 11am | 3pm |
-| Friday | | 11am | 3pm |
+| Thursday | | 10:30am | 3pm |
+| Friday | | 10:30am | 3pm |
 | Saturday | | 10am | 3pm |
 | Sunday | | 10am | 3pm |
 
 
 
-*last updated:* August 24, 2026
+*last updated:* Oct. 8, 2026
