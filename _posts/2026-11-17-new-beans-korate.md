@@ -1,7 +1,7 @@
 ---
-layout:post
+layout: post
 title: New Beans, Nov. 2026
-date:2026-11-13
+date: 2026-11-13
 ---
 
 New beans are entering the roast cycle!
