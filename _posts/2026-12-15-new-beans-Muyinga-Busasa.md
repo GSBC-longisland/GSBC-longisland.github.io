@@ -9,5 +9,5 @@ It's a natural process from Burundi and it smells awesome!
 This might end up in the hopper before Christmas, but definitely before the new year.
 
 Here's the 
-![link](https://www.sweetmarias.com/products/burundi-dry-process-muyinga-busasa-8997?company_location_changed=true&variant=67724931465366)
+[link](https://www.sweetmarias.com/products/burundi-dry-process-muyinga-busasa-8997?company_location_changed=true&variant=67724931465366)
 to the specsheet from the importer.
